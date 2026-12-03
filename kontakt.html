@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt — Stjepan Velc</title>
+    <meta name="description" content="Kontaktirajte Stjepana Velca — softverskog developera.">
+    <link rel="icon" href="https://github.com/StjepanVelc.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">Stjepan Velc</a>
+        <nav class="site-nav">
+            <a href="index.html#projects" data-i18n="nav.projects">Projekti</a>
+            <a href="o-meni.html" data-i18n="nav.about">O meni</a>
+            <a href="kontakt.html" class="active" data-i18n="nav.contact">Kontakt</a>
+            <button id="langToggle" class="lang-toggle" type="button" aria-label="Promijeni jezik">
+                <span id="langHr">HR</span> / <span id="langEn">EN</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="page-header">
+            <h1 data-i18n="contact.title">Kontakt</h1>
+            <p class="page-subtitle" data-i18n="contact.subtitle">Otvoren sam za suradnju, projekte i prilike za
+                posao.</p>
+        </div>
+
+        <section class="section">
+            <p data-i18n="contact.prompt">Pošaljite mi poruku:</p>
+
+            <form id="contactForm" class="contact-form">
+                <input type="text" name="name" placeholder="Vaše ime" data-i18n-placeholder="contact.name" required>
+                <input type="email" name="email" placeholder="Vaš email" data-i18n-placeholder="contact.email"
+                    required>
+                <textarea name="message" placeholder="Vaša poruka" data-i18n-placeholder="contact.message" rows="5"
+                    required></textarea>
+                <button type="submit" class="btn btn-primary" data-i18n="contact.send">Pošalji</button>
+            </form>
+
+            <div id="formMessage" class="form-message"></div>
+
+            <p class="contact-line">
+                <span data-i18n="contact.direct">Ili direktno:</span>
+                <a href="mailto:stjepan.velc@gmail.com">stjepan.velc@gmail.com</a>
+            </p>
+            <p class="contact-line">
+                GitHub:
+                <a href="https://github.com/StjepanVelc" target="_blank"
+                    rel="noopener noreferrer">github.com/StjepanVelc</a>
+            </p>
+            <p class="contact-line">
+                LinkedIn:
+                <a href="https://linkedin.com/in/stjepanvelc" target="_blank"
+                    rel="noopener noreferrer">linkedin.com/in/stjepanvelc</a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Stjepan Velc</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+
+</body>
+
+</html>

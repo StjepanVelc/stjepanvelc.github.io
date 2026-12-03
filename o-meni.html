@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>O meni — Stjepan Velc</title>
+    <meta name="description"
+        content="Životopis Stjepana Velca — softverski developer: obrazovanje, certifikati, znanja i vještine.">
+    <link rel="icon" href="https://github.com/StjepanVelc.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">Stjepan Velc</a>
+        <nav class="site-nav">
+            <a href="index.html#projects" data-i18n="nav.projects">Projekti</a>
+            <a href="o-meni.html" class="active" data-i18n="nav.about">O meni</a>
+            <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+            <button id="langToggle" class="lang-toggle" type="button" aria-label="Promijeni jezik">
+                <span id="langHr">HR</span> / <span id="langEn">EN</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="page-header">
+            <h1 data-i18n="cv.title">O meni</h1>
+            <p class="page-subtitle" data-i18n="cv.role">Softverski developer — backend razvoj i distribuirani
+                sustavi</p>
+        </div>
+
+        <!-- PROFILE -->
+        <section class="section">
+            <h2 data-i18n="cv.profile.title">Profil</h2>
+            <p data-i18n="cv.profile.text">
+                Samostalno motiviran backend developer fokusiran na Python, FastAPI i distribuirane
+                sustave. Radim na production-style backend projektima koji uključuju mikroservisnu
+                arhitekturu, cache strategije, event-driven invalidaciju, observability, obradu većih
+                količina podataka i skalabilne backend sustave. Fokusiran sam na performanse,
+                pouzdanost, dijagnostiku sustava i čistu servisnu arhitekturu.
+            </p>
+        </section>
+
+        <!-- CURRENT -->
+        <section class="section">
+            <h2 data-i18n="cv.now.title">Čime se trenutačno bavim</h2>
+            <div class="cv-list">
+                <article class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3 data-i18n="cv.now.fit.title">Fakultet informacijskih tehnologija – FIT UNMO, Mostar
+                            <span class="badge" data-i18n="cv.now.badge">U tijeku</span>
+                        </h3>
+                        <span class="cv-period" data-i18n="cv.edu.fit.period">2026. – 2030. (očekivani
+                            završetak)</span>
+                    </div>
+                    <p class="cv-degree" data-i18n="cv.now.fit.desc">Softversko inženjerstvo — prva godina
+                        studija</p>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3 data-i18n="cv.now.itba.title">IT Business Academy
+                            <span class="badge" data-i18n="cv.now.badge2">U tijeku</span>
+                        </h3>
+                        <span class="cv-period">2026.</span>
+                    </div>
+                    <p class="cv-degree" data-i18n="cv.now.itba.desc">Program IT Management, generacija 2026.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section">
+            <h2 data-i18n="cv.edu.title">Obrazovanje</h2>
+            <div class="cv-list">
+                <article class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3 data-i18n="cv.edu.fit.title">Fakultet informacijskih tehnologija – FIT UNMO, Mostar</h3>
+                        <span class="cv-period" data-i18n="cv.edu.fit.period2">2026. – 2030. (očekivani
+                            završetak)</span>
+                    </div>
+                    <p class="cv-degree" data-i18n="cv.edu.fit.degree">Softversko inženjerstvo</p>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3 data-i18n="cv.edu.libar.title">LIBAR Obrazovanje odraslih</h3>
+                        <span class="cv-period" data-i18n="cv.edu.libar.period">2024. – 2026.</span>
+                    </div>
+                    <p class="cv-degree" data-i18n="cv.edu.libar.degree">Elektrotehničar — dopunsko srednjoškolsko
+                        obrazovanje, završena četvrta godina i matura</p>
+                </article>
+
+                <article class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3 data-i18n="cv.edu.horvat.title">Srednja strukovna škola Antuna Horvata, Đakovo</h3>
+                        <span class="cv-period" data-i18n="cv.edu.horvat.period">2006. – 2009.</span>
+                    </div>
+                    <p class="cv-degree" data-i18n="cv.edu.horvat.degree">Elektromehaničar</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="section">
+            <h2 data-i18n="cv.cert.title">Certifikati i edukacije</h2>
+            <div class="cv-list">
+                <article class="cv-entry">
+                    <div class="cv-entry-head">
+                        <h3 data-i18n="cv.cert.ita.title">ITAcademy – School of Programming, Sarajevo</h3>
+                        <span class="cv-period" data-i18n="cv.cert.ita.period">2025. – 2026.</span>
+                    </div>
+                    <p class="cv-degree" data-i18n="cv.cert.ita.desc">Jednogodišnji program AI &amp; Python
+                        Development. Stečena kvalifikacija: Certified Python Data Analyst.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section">
+            <h2 data-i18n="cv.skills.title">Znanja i vještine</h2>
+            <div class="chips">
+                <span class="chip">Python (FastAPI, Flask)</span>
+                <span class="chip">C++20 · WebAssembly</span>
+                <span class="chip">PostgreSQL, SQLite</span>
+                <span class="chip">Redis (cache-aside, TTL, invalidacija)</span>
+                <span class="chip">REST API, gRPC</span>
+                <span class="chip">Docker, Docker Compose, Nginx</span>
+                <span class="chip">Kafka, Debezium, CDC</span>
+                <span class="chip">Prometheus, Grafana, Jaeger, OpenTelemetry</span>
+                <span class="chip">JWT, API Gateway pattern</span>
+                <span class="chip" data-i18n="cv.skills.micro">Mikroservisna arhitektura</span>
+                <span class="chip" data-i18n="cv.skills.algo">Algoritmi i strukture podataka</span>
+            </div>
+        </section>
+
+        <!-- COMMUNICATION -->
+        <section class="section">
+            <h2 data-i18n="cv.comm.title">Komunikacija</h2>
+            <p data-i18n="cv.comm.text">
+                Jasno prenosim tehničke ideje i rješenja kroz strukturirano objašnjavanje problema i
+                pristupa. Fokusiram se na pojednostavljivanje kompleksnih koncepata u razumljiv oblik
+                i aktivno sudjelujem u zajedničkom rješavanju problema i razmjeni tehničkog znanja.
+            </p>
+        </section>
+
+        <div class="cv-cta">
+            <a href="index.html#projects" class="btn btn-primary" data-i18n="cv.cta.projects">Pogledaj projekte</a>
+            <a href="kontakt.html" class="btn btn-link" data-i18n="cv.cta.contact">Kontaktiraj me →</a>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Stjepan Velc</p>
+    </footer>
+
+    <script src="i18n.js"></script>
+
+</body>
+
+</html>

@@ -20,11 +20,11 @@
 <body>
 
     <header class="site-header">
-        <a href="#top" class="brand">Stjepan Velc</a>
+        <a href="index.html" class="brand">Stjepan Velc</a>
         <nav class="site-nav">
             <a href="#projects" data-i18n="nav.projects">Projekti</a>
-            <a href="#about" data-i18n="nav.about">O meni</a>
-            <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+            <a href="o-meni.html" data-i18n="nav.about">O meni</a>
+            <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
             <button id="langToggle" class="lang-toggle" type="button" aria-label="Promijeni jezik">
                 <span id="langHr">HR</span> / <span id="langEn">EN</span>
             </button>
@@ -153,7 +153,7 @@
             </div>
         </section>
 
-        <!-- ABOUT -->
+        <!-- ABOUT (summary) -->
         <section id="about" class="section">
             <h2 data-i18n="about.title">O meni</h2>
             <p data-i18n="about.p1">
@@ -162,37 +162,8 @@
                 cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima
                 sistemskog dizajna.
             </p>
-            <p data-i18n="about.p2">
-                Posebno me zanimaju stabilnost sustava, obrada podataka, jasna arhitektura aplikacija
-                i rješavanje stvarnih problema kroz pouzdana rješenja — od web API-ja do nativnih
-                C++ aplikacija.
-            </p>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="section">
-            <h2 data-i18n="contact.title">Kontakt</h2>
-            <p data-i18n="contact.prompt">Pošaljite mi poruku:</p>
-
-            <form id="contactForm" class="contact-form">
-                <input type="text" name="name" placeholder="Vaše ime" data-i18n-placeholder="contact.name" required>
-                <input type="email" name="email" placeholder="Vaš email" data-i18n-placeholder="contact.email"
-                    required>
-                <textarea name="message" placeholder="Vaša poruka" data-i18n-placeholder="contact.message" rows="5"
-                    required></textarea>
-                <button type="submit" class="btn btn-primary" data-i18n="contact.send">Pošalji</button>
-            </form>
-
-            <div id="formMessage" class="form-message"></div>
-
-            <p class="contact-line">
-                <span data-i18n="contact.direct">Ili direktno:</span>
-                <a href="mailto:stjepan.velc@gmail.com">stjepan.velc@gmail.com</a>
-            </p>
-            <p class="contact-line">
-                GitHub:
-                <a href="https://github.com/StjepanVelc" target="_blank"
-                    rel="noopener noreferrer">github.com/StjepanVelc</a>
+            <p>
+                <a href="o-meni.html" class="btn btn-link" data-i18n="about.more">Više o meni →</a>
             </p>
         </section>
 
@@ -202,166 +173,7 @@
         <p>© 2026 Stjepan Velc</p>
     </footer>
 
-    <script>
-        function detectInitialLanguage() {
-            const saved = localStorage.getItem('siteLang');
-            if (saved) {
-                return saved;
-            }
-            const browserLang = (navigator.language || '').toLowerCase();
-            return browserLang.startsWith('en') ? 'en' : 'hr';
-        }
-
-        let currentLang = detectInitialLanguage();
-
-        const translations = {
-            hr: {
-                'nav.projects': 'Projekti',
-                'nav.about': 'O meni',
-                'nav.contact': 'Kontakt',
-                'hero.title': 'Softverski developer',
-                'hero.lead': 'Razvijam aplikacije i sustave za obradu podataka. Moj rad obuhvaća projektiranje arhitekture, razvoj API-ja i implementaciju poslovnih pravila.',
-                'hero.cta': 'Pogledaj projekte',
-                'featured.label': 'Izdvojeni projekt',
-                'featured.title': 'Pretraga i preporuka lokalnih tvrtki',
-                'featured.desc': 'Mikroservisni sustav za pretragu i preporuke lokalnih tvrtki nad više od 10 milijuna zapisa. API Gateway, Redis cache-aside strategija, gRPC komunikacija između servisa, PostgreSQL i Docker infrastruktura.',
-                'featured.link': 'Pogledaj projekt ↗',
-                'projects.title': 'Odabrani projekti',
-                'projects.mathengine.desc': 'Interaktivni alat za učenje matematike koji prikazuje postupak rješavanja korak po korak i grafički prikaz rezultata. Matematička jezgra napisana je u C++-u i izvodi se izravno u pregledniku putem WebAssemblyja.',
-                'projects.mathengine.demo': 'Isprobaj uživo ↗',
-                'projects.mathengine.alt': 'MathEngine: linearna jednadžba 3(x - 1) = x + 5 riješena korak po korak, rješenje x = 4',
-                'projects.servicetrack.desc': 'Nativna Windows desktop aplikacija za servisne radionice — radni nalozi, klijenti, uređaji, evidencija rada i dijelova te izvoz računa.',
-                'projects.onlineShop.desc': 'REST API za e-commerce s JWT autentifikacijom, administratorskim panelom, transakcijskom obradom narudžbi i slojevitom arhitekturom.',
-                'projects.smartshop.desc': 'Desktop sustav za upravljanje zalihama i narudžbama s tro-slojnom arhitekturom, validacijom podataka i atomskim transakcijama.',
-                'ml.title': 'Strojno učenje',
-                'ml.classifier.desc': 'Klasifikacija slika elektroničkih komponenti konvolucijskim mrežama i transfer learningom (ResNet18, EfficientNet-B0), sa Streamlit sučeljem za interaktivnu predikciju.',
-                'ml.carPrice.desc': 'Cjelovit regresijski ML proces za predviđanje cijena rabljenih automobila — od čišćenja podataka i inženjeringa značajki do usporedbe modela i finalnog Random Forest modela.',
-                'about.title': 'O meni',
-                'about.p1': 'Softverski developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju skalabilnih sustava. Kroz projekte radim s REST API-jima, mikroservisnom arhitekturom, cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima sistemskog dizajna.',
-                'about.p2': 'Posebno me zanimaju stabilnost sustava, obrada podataka, jasna arhitektura aplikacija i rješavanje stvarnih problema kroz pouzdana rješenja — od web API-ja do nativnih C++ aplikacija.',
-                'contact.title': 'Kontakt',
-                'contact.prompt': 'Pošaljite mi poruku:',
-                'contact.name': 'Vaše ime',
-                'contact.email': 'Vaš email',
-                'contact.message': 'Vaša poruka',
-                'contact.send': 'Pošalji',
-                'contact.direct': 'Ili direktno:'
-            },
-            en: {
-                'nav.projects': 'Projects',
-                'nav.about': 'About',
-                'nav.contact': 'Contact',
-                'hero.title': 'Software Developer',
-                'hero.lead': 'I build applications and data processing systems. My work covers architecture design, API development, and business rule implementation.',
-                'hero.cta': 'View projects',
-                'featured.label': 'Featured project',
-                'featured.title': 'Local business search & recommendations',
-                'featured.desc': 'Microservices system for searching and recommending local businesses across 10M+ records. API Gateway, Redis cache-aside strategy, gRPC inter-service communication, PostgreSQL, and Docker infrastructure.',
-                'featured.link': 'View project ↗',
-                'projects.title': 'Selected Projects',
-                'projects.mathengine.desc': 'Interactive mathematics learning tool that shows step-by-step solutions and graphical results. The math core is written in C++ and runs directly in the browser via WebAssembly.',
-                'projects.mathengine.demo': 'Try it live ↗',
-                'projects.mathengine.alt': 'MathEngine: linear equation 3(x - 1) = x + 5 solved step by step, solution x = 4',
-                'projects.servicetrack.desc': 'Native Windows desktop application for service workshops — work orders, clients, devices, labor and parts tracking, and invoice export.',
-                'projects.onlineShop.desc': 'REST API for e-commerce with JWT authentication, admin panel, transactional order processing, and layered architecture.',
-                'projects.smartshop.desc': 'Desktop system for inventory and order management with a three-layer architecture, data validation, and atomic transactions.',
-                'ml.title': 'Machine Learning',
-                'ml.classifier.desc': 'Image classification of electronic components using convolutional networks and transfer learning (ResNet18, EfficientNet-B0), with a Streamlit interface for interactive prediction.',
-                'ml.carPrice.desc': 'End-to-end regression ML workflow for predicting used car prices — from data cleaning and feature engineering to model comparison and a final Random Forest model.',
-                'about.title': 'About Me',
-                'about.p1': 'Software developer focused on backend development, application architecture, and building scalable systems. Through projects, I work with REST APIs, microservice architecture, caching mechanisms, relational databases, containerization, and system design principles.',
-                'about.p2': 'I am especially interested in system stability, data processing, clear application architecture, and solving real-world problems through reliable solutions — from web APIs to native C++ applications.',
-                'contact.title': 'Contact',
-                'contact.prompt': 'Send me a message:',
-                'contact.name': 'Your name',
-                'contact.email': 'Your email',
-                'contact.message': 'Your message',
-                'contact.send': 'Send',
-                'contact.direct': 'Or directly:'
-            }
-        };
-
-        function setLanguage(lang) {
-            const selected = translations[lang] ? lang : 'hr';
-            const i18n = translations[selected];
-
-            document.documentElement.lang = selected;
-
-            document.querySelectorAll('[data-i18n]').forEach((el) => {
-                const key = el.dataset.i18n;
-                if (i18n[key]) {
-                    el.textContent = i18n[key];
-                }
-            });
-
-            document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-                const key = el.dataset.i18nPlaceholder;
-                if (i18n[key]) {
-                    el.placeholder = i18n[key];
-                }
-            });
-
-            document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
-                const key = el.dataset.i18nAlt;
-                if (i18n[key]) {
-                    el.alt = i18n[key];
-                }
-            });
-
-            document.getElementById('langHr').classList.toggle('active', selected === 'hr');
-            document.getElementById('langEn').classList.toggle('active', selected === 'en');
-
-            currentLang = selected;
-            localStorage.setItem('siteLang', selected);
-        }
-
-        setLanguage(currentLang);
-
-        document.getElementById('langToggle').addEventListener('click', function () {
-            setLanguage(currentLang === 'hr' ? 'en' : 'hr');
-        });
-
-        document.getElementById('contactForm').addEventListener('submit', async function (e) {
-            e.preventDefault();
-
-            const formData = {
-                name: this.name.value,
-                email: this.email.value,
-                message: this.message.value
-            };
-
-            const messageDiv = document.getElementById('formMessage');
-            const submitButton = this.querySelector('button');
-
-            submitButton.disabled = true;
-            submitButton.textContent = currentLang === 'en' ? 'Sending...' : 'Šaljem...';
-
-            try {
-                const response = await fetch('/api/contact', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(formData)
-                });
-
-                const result = await response.json();
-
-                if (response.ok && result.success) {
-                    messageDiv.textContent = currentLang === 'en' ? '✓ Message sent' : '✓ Poruka poslana';
-                    messageDiv.className = 'form-message success';
-                    this.reset();
-                } else {
-                    messageDiv.textContent = currentLang === 'en' ? '✗ Error' : '✗ Greška';
-                    messageDiv.className = 'form-message error';
-                }
-            } catch {
-                messageDiv.textContent = currentLang === 'en' ? '✗ Sending failed' : '✗ Greška pri slanju';
-                messageDiv.className = 'form-message error';
-            }
-
-            submitButton.disabled = false;
-            submitButton.textContent = currentLang === 'en' ? 'Send' : 'Pošalji';
-        });
-    </script>
+    <script src="i18n.js"></script>
 
 </body>
 
