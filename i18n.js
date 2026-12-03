@@ -216,16 +216,22 @@ if (langToggle) {
     });
 }
 
-// Kontakt forma (postoji samo na kontakt.html)
+// Kontakt forma (postoji samo na kontakt.html) — šalje preko Web3Forms na e-poštu.
+const WEB3FORMS_ACCESS_KEY = 'a444a6f5-9d89-4124-9299-730113a8cc21';
+
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
     contactForm.addEventListener('submit', async function (e) {
         e.preventDefault();
 
-        const formData = {
+        const payload = {
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: 'Nova poruka s portfolija (stjepanvelc.github.io)',
+            from_name: 'Portfolio kontakt forma',
             name: this.name.value,
             email: this.email.value,
-            message: this.message.value
+            message: this.message.value,
+            botcheck: this.botcheck.checked
         };
 
         const messageDiv = document.getElementById('formMessage');
@@ -235,10 +241,13 @@ if (contactForm) {
         submitButton.textContent = currentLang === 'en' ? 'Sending...' : 'Šaljem...';
 
         try {
-            const response = await fetch('/api/contact', {
+            const response = await fetch('https://api.web3forms.com/submit', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(formData)
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(payload)
             });
 
             const result = await response.json();

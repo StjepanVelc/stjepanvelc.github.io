@@ -435,6 +435,11 @@ main {
     color: var(--ink);
 }
 
+/* Honeypot polje — skriveno od ljudi, vidljivo botovima */
+.contact-form .botcheck {
+    display: none;
+}
+
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: 2px solid var(--accent);

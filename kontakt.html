@@ -37,6 +37,9 @@
                 obrasca ili izravno e-poštom.</p>
 
             <form id="contactForm" class="contact-form">
+                <!-- Honeypot protiv spama (Web3Forms) -->
+                <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off"
+                    aria-hidden="true">
                 <input type="text" name="name" placeholder="Vaše ime" data-i18n-placeholder="contact.name" required>
                 <input type="email" name="email" placeholder="Vaš email" data-i18n-placeholder="contact.email"
                     required>
