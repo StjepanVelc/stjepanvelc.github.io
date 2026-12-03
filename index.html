@@ -38,8 +38,9 @@
             <div class="hero-intro">
                 <h1 data-i18n="hero.title">Softverski developer</h1>
                 <p data-i18n="hero.lead">
-                    Razvijam aplikacije i sustave za obradu podataka. Moj rad obuhvaća projektiranje
-                    arhitekture, razvoj API-ja i implementaciju poslovnih pravila.
+                    Razvijam poslovne aplikacije, API-je i sustave za obradu podataka. Među mojim su
+                    projektima aplikacija za vođenje servisne radionice, sustav za pretragu tvrtki i
+                    interaktivni alat za učenje matematike.
                 </p>
                 <div class="hero-actions">
                     <a href="#projects" class="btn btn-primary" data-i18n="hero.cta">Pogledaj projekte</a>
@@ -52,14 +53,14 @@
                 <p class="featured-label" data-i18n="featured.label">Izdvojeni projekt</p>
                 <h2 data-i18n="featured.title">Pretraga i preporuka lokalnih tvrtki</h2>
                 <p data-i18n="featured.desc">
-                    Mikroservisni sustav za pretragu i preporuke lokalnih tvrtki nad više od 10 milijuna
-                    zapisa. API Gateway, Redis cache-aside strategija, gRPC komunikacija između servisa,
-                    PostgreSQL i Docker infrastruktura.
+                    Sustav omogućuje pretragu lokalnih tvrtki i daje preporuke prema udaljenosti,
+                    kategoriji i ocjeni. Baza sadrži oko 10,2 milijuna zapisa — podatke o tvrtkama,
+                    korisnicima i recenzijama.
                 </p>
                 <div class="featured-footer">
                     <span class="tech">FastAPI · PostgreSQL · Redis · gRPC · Docker</span>
                     <a href="https://github.com/StjepanVelc/yelp-system" target="_blank" rel="noopener noreferrer"
-                        data-i18n="featured.link">Pogledaj projekt ↗</a>
+                        data-i18n="featured.link">Izvorni kod na GitHubu ↗</a>
                 </div>
             </aside>
         </section>
@@ -73,9 +74,9 @@
                     <h3>MathEngine</h3>
                     <span class="tech">C++20 · WebAssembly · JavaScript</span>
                     <p data-i18n="projects.mathengine.desc">
-                        Interaktivni alat za učenje matematike koji prikazuje postupak rješavanja korak
-                        po korak i grafički prikaz rezultata. Matematička jezgra napisana je u C++-u i
-                        izvodi se izravno u pregledniku putem WebAssemblyja.
+                        Interaktivni alat za učenje matematike prikazuje korake rješavanja zadatka i
+                        grafički prikazuje rezultat. Matematička jezgra napisana je u C++-u i izvršava
+                        se izravno u pregledniku putem WebAssemblyja.
                     </p>
                     <div class="project-links">
                         <a href="https://stjepanvelc.github.io/MathEngine/" target="_blank" rel="noopener noreferrer"
@@ -98,8 +99,9 @@
                             rel="noopener noreferrer">ServiceTrack</a></h3>
                     <span class="tech">C++20 · Win32 API</span>
                     <p data-i18n="projects.servicetrack.desc">
-                        Nativna Windows desktop aplikacija za servisne radionice — radni nalozi, klijenti,
-                        uređaji, evidencija rada i dijelova te izvoz računa.
+                        Aplikacija za Windows koja servisnoj radionici omogućuje praćenje popravka od
+                        zaprimanja uređaja do izvoza računa. Uz svaki radni nalog vodi evidenciju
+                        klijenta, obavljenih radova i utrošenih dijelova.
                     </p>
                 </article>
 
@@ -108,8 +110,9 @@
                             rel="noopener noreferrer">Online Shop API</a></h3>
                     <span class="tech">Python · FastAPI · React · SQLite · JWT</span>
                     <p data-i18n="projects.onlineShop.desc">
-                        REST API za e-commerce s JWT autentifikacijom, administratorskim panelom,
-                        transakcijskom obradom narudžbi i slojevitom arhitekturom.
+                        API za internetsku trgovinu s autentifikacijom korisnika i administratorskim
+                        sučeljem. Narudžbe se obrađuju transakcijski kako bi povezane promjene u bazi
+                        ostale usklađene.
                     </p>
                 </article>
 
@@ -118,8 +121,8 @@
                             rel="noopener noreferrer">SmartShop</a></h3>
                     <span class="tech">Python · Tkinter · SQLite</span>
                     <p data-i18n="projects.smartshop.desc">
-                        Desktop sustav za upravljanje zalihama i narudžbama s tro-slojnom arhitekturom,
-                        validacijom podataka i atomskim transakcijama.
+                        Aplikacija za upravljanje zalihama i narudžbama. Provjerava unesene podatke i
+                        povezane izmjene sprema u jednoj transakciji.
                     </p>
                 </article>
             </div>
@@ -134,9 +137,9 @@
                             rel="noopener noreferrer">Electronic Parts Classifier</a></h3>
                     <span class="tech">Python · PyTorch · Streamlit</span>
                     <p data-i18n="ml.classifier.desc">
-                        Klasifikacija slika elektroničkih komponenti konvolucijskim mrežama i transfer
-                        learningom (ResNet18, EfficientNet-B0), sa Streamlit sučeljem za interaktivnu
-                        predikciju.
+                        Aplikacija prepoznaje vrstu elektroničke komponente na učitanoj fotografiji.
+                        Za klasifikaciju slika korištene su konvolucijske neuronske mreže ResNet18 i
+                        EfficientNet-B0.
                     </p>
                 </article>
 
@@ -145,9 +148,9 @@
                             rel="noopener noreferrer">Used Car Price Prediction</a></h3>
                     <span class="tech">Python · scikit-learn · Pandas</span>
                     <p data-i18n="ml.carPrice.desc">
-                        Cjelovit regresijski ML proces za predviđanje cijena rabljenih automobila — od
-                        čišćenja podataka i inženjeringa značajki do usporedbe modela i finalnog Random
-                        Forest modela.
+                        Model procjenjuje cijenu rabljenog automobila na temelju njegovih obilježja.
+                        Projekt obuhvaća pripremu podataka, usporedbu regresijskih modela i odabir
+                        modela slučajne šume (Random Forest).
                     </p>
                 </article>
             </div>
@@ -157,10 +160,10 @@
         <section id="about" class="section">
             <h2 data-i18n="about.title">O meni</h2>
             <p data-i18n="about.p1">
-                Softverski developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju
-                skalabilnih sustava. Kroz projekte radim s REST API-jima, mikroservisnom arhitekturom,
-                cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima
-                sistemskog dizajna.
+                Studiram softversko inženjerstvo u Mostaru, a prethodno sam se školovao za
+                elektromehaničara i elektrotehničara. To se iskustvo vidi i u izboru mojih projekata,
+                od aplikacije za servisne radionice do prepoznavanja elektroničkih komponenti na
+                fotografijama.
             </p>
             <p>
                 <a href="o-meni.html" class="btn btn-link" data-i18n="about.more">Više o meni →</a>

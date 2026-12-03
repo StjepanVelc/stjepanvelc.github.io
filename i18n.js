@@ -19,70 +19,69 @@ const translations = {
 
         // Početna
         'hero.title': 'Softverski developer',
-        'hero.lead': 'Razvijam aplikacije i sustave za obradu podataka. Moj rad obuhvaća projektiranje arhitekture, razvoj API-ja i implementaciju poslovnih pravila.',
+        'hero.lead': 'Razvijam poslovne aplikacije, API-je i sustave za obradu podataka. Među mojim su projektima aplikacija za vođenje servisne radionice, sustav za pretragu tvrtki i interaktivni alat za učenje matematike.',
         'hero.cta': 'Pogledaj projekte',
         'featured.label': 'Izdvojeni projekt',
         'featured.title': 'Pretraga i preporuka lokalnih tvrtki',
-        'featured.desc': 'Mikroservisni sustav za pretragu i preporuke lokalnih tvrtki nad više od 10 milijuna zapisa. API Gateway, Redis cache-aside strategija, gRPC komunikacija između servisa, PostgreSQL i Docker infrastruktura.',
-        'featured.link': 'Pogledaj projekt ↗',
+        'featured.desc': 'Sustav omogućuje pretragu lokalnih tvrtki i daje preporuke prema udaljenosti, kategoriji i ocjeni. Baza sadrži oko 10,2 milijuna zapisa — podatke o tvrtkama, korisnicima i recenzijama.',
+        'featured.link': 'Izvorni kod na GitHubu ↗',
         'projects.title': 'Odabrani projekti',
-        'projects.mathengine.desc': 'Interaktivni alat za učenje matematike koji prikazuje postupak rješavanja korak po korak i grafički prikaz rezultata. Matematička jezgra napisana je u C++-u i izvodi se izravno u pregledniku putem WebAssemblyja.',
+        'projects.mathengine.desc': 'Interaktivni alat za učenje matematike prikazuje korake rješavanja zadatka i grafički prikazuje rezultat. Matematička jezgra napisana je u C++-u i izvršava se izravno u pregledniku putem WebAssemblyja.',
         'projects.mathengine.demo': 'Isprobaj uživo ↗',
         'projects.mathengine.alt': 'MathEngine: linearna jednadžba 3(x - 1) = x + 5 riješena korak po korak, rješenje x = 4',
-        'projects.servicetrack.desc': 'Nativna Windows desktop aplikacija za servisne radionice — radni nalozi, klijenti, uređaji, evidencija rada i dijelova te izvoz računa.',
-        'projects.onlineShop.desc': 'REST API za e-commerce s JWT autentifikacijom, administratorskim panelom, transakcijskom obradom narudžbi i slojevitom arhitekturom.',
-        'projects.smartshop.desc': 'Desktop sustav za upravljanje zalihama i narudžbama s tro-slojnom arhitekturom, validacijom podataka i atomskim transakcijama.',
+        'projects.servicetrack.desc': 'Aplikacija za Windows koja servisnoj radionici omogućuje praćenje popravka od zaprimanja uređaja do izvoza računa. Uz svaki radni nalog vodi evidenciju klijenta, obavljenih radova i utrošenih dijelova.',
+        'projects.onlineShop.desc': 'API za internetsku trgovinu s autentifikacijom korisnika i administratorskim sučeljem. Narudžbe se obrađuju transakcijski kako bi povezane promjene u bazi ostale usklađene.',
+        'projects.smartshop.desc': 'Aplikacija za upravljanje zalihama i narudžbama. Provjerava unesene podatke i povezane izmjene sprema u jednoj transakciji.',
         'ml.title': 'Strojno učenje',
-        'ml.classifier.desc': 'Klasifikacija slika elektroničkih komponenti konvolucijskim mrežama i transfer learningom (ResNet18, EfficientNet-B0), sa Streamlit sučeljem za interaktivnu predikciju.',
-        'ml.carPrice.desc': 'Cjelovit regresijski ML proces za predviđanje cijena rabljenih automobila — od čišćenja podataka i inženjeringa značajki do usporedbe modela i finalnog Random Forest modela.',
+        'ml.classifier.desc': 'Aplikacija prepoznaje vrstu elektroničke komponente na učitanoj fotografiji. Za klasifikaciju slika korištene su konvolucijske neuronske mreže ResNet18 i EfficientNet-B0.',
+        'ml.carPrice.desc': 'Model procjenjuje cijenu rabljenog automobila na temelju njegovih obilježja. Projekt obuhvaća pripremu podataka, usporedbu regresijskih modela i odabir modela slučajne šume (Random Forest).',
         'about.title': 'O meni',
-        'about.p1': 'Softverski developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju skalabilnih sustava. Kroz projekte radim s REST API-jima, mikroservisnom arhitekturom, cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima sistemskog dizajna.',
+        'about.p1': 'Studiram softversko inženjerstvo u Mostaru, a prethodno sam se školovao za elektromehaničara i elektrotehničara. To se iskustvo vidi i u izboru mojih projekata, od aplikacije za servisne radionice do prepoznavanja elektroničkih komponenti na fotografijama.',
         'about.more': 'Više o meni →',
 
         // O meni (životopis)
         'cv.title': 'O meni',
-        'cv.role': 'Softverski developer — backend razvoj i distribuirani sustavi',
+        'cv.role': 'Softverski developer i student softverskog inženjerstva u Mostaru',
         'cv.profile.title': 'Profil',
-        'cv.profile.text': 'Samostalno motiviran backend developer fokusiran na Python, FastAPI i distribuirane sustave. Radim na production-style backend projektima koji uključuju mikroservisnu arhitekturu, cache strategije, event-driven invalidaciju, observability, obradu većih količina podataka i skalabilne backend sustave. Fokusiran sam na performanse, pouzdanost, dijagnostiku sustava i čistu servisnu arhitekturu.',
-        'cv.now.title': 'Čime se trenutačno bavim',
-        'cv.now.badge': 'U tijeku',
-        'cv.now.badge2': 'U tijeku',
-        'cv.now.fit.title': 'Fakultet informacijskih tehnologija – FIT UNMO, Mostar',
-        'cv.now.fit.desc': 'Softversko inženjerstvo — prva godina studija',
-        'cv.now.itba.title': 'IT Business Academy',
-        'cv.now.itba.desc': 'Program IT Management, generacija 2026.',
-        'cv.edu.title': 'Obrazovanje',
+        'cv.profile.p1': 'Razvijam aplikacije za rad s podacima, od poslovnih alata za Windows do distribuiranih servisa. Projektiram modele podataka i API-je te implementiram pravila prema kojima aplikacija radi.',
+        'cv.profile.p2': 'U <a href="https://github.com/StjepanVelc/yelp-system" target="_blank" rel="noopener noreferrer">sustavu za pretragu lokalnih tvrtki</a> povezao sam servise koji obrađuju upite nad podacima iz više povezanih tablica. U projektu <a href="https://github.com/StjepanVelc/MathEngine" target="_blank" rel="noopener noreferrer">MathEngine</a> razvio sam matematičku jezgru u C++-u koja se izvršava u pregledniku i prikazuje postupak rješavanja zadatka. Oba projekta imaju javno dostupan izvorni kod.',
+        'cv.badge.current': 'U tijeku',
+        'cv.edu.title': 'Obrazovanje i usavršavanje',
         'cv.edu.fit.title': 'Fakultet informacijskih tehnologija – FIT UNMO, Mostar',
-        'cv.edu.fit.degree': 'Softversko inženjerstvo',
+        'cv.edu.fit.degree': 'Softversko inženjerstvo — prva godina studija',
         'cv.edu.fit.period': '2026. – 2030. (očekivani završetak)',
-        'cv.edu.fit.period2': '2026. – 2030. (očekivani završetak)',
+        'cv.edu.itba.title': 'IT Business Academy',
+        'cv.edu.itba.degree': 'Program IT Management, generacija 2026.',
+        'cv.edu.ita.title': 'ITAcademy – School of Programming, Sarajevo',
+        'cv.edu.ita.degree': 'Jednogodišnji program AI & Python Development. Stečena kvalifikacija: Certified Python Data Analyst.',
+        'cv.edu.ita.period': '2025. – 2026.',
         'cv.edu.libar.title': 'LIBAR Obrazovanje odraslih',
         'cv.edu.libar.degree': 'Elektrotehničar — dopunsko srednjoškolsko obrazovanje, završena četvrta godina i matura',
         'cv.edu.libar.period': '2024. – 2026.',
         'cv.edu.horvat.title': 'Srednja strukovna škola Antuna Horvata, Đakovo',
         'cv.edu.horvat.degree': 'Elektromehaničar',
         'cv.edu.horvat.period': '2006. – 2009.',
-        'cv.cert.title': 'Certifikati i edukacije',
-        'cv.cert.ita.title': 'ITAcademy – School of Programming, Sarajevo',
-        'cv.cert.ita.period': '2025. – 2026.',
-        'cv.cert.ita.desc': 'Jednogodišnji program AI & Python Development. Stečena kvalifikacija: Certified Python Data Analyst.',
         'cv.skills.title': 'Znanja i vještine',
+        'cv.skills.lang': 'Jezici',
+        'cv.skills.dev': 'Razvoj aplikacija i komunikacija',
+        'cv.skills.data': 'Baze podataka i obrada',
+        'cv.skills.infra': 'Infrastruktura i nadzor',
         'cv.skills.micro': 'Mikroservisna arhitektura',
         'cv.skills.algo': 'Algoritmi i strukture podataka',
-        'cv.comm.title': 'Komunikacija',
-        'cv.comm.text': 'Jasno prenosim tehničke ideje i rješenja kroz strukturirano objašnjavanje problema i pristupa. Fokusiram se na pojednostavljivanje kompleksnih koncepata u razumljiv oblik i aktivno sudjelujem u zajedničkom rješavanju problema i razmjeni tehničkog znanja.',
+        'cv.work.title': 'Način rada',
+        'cv.work.text': 'Tehničke odluke objašnjavam kroz problem koji rješavaju. U dokumentaciji opisujem kako su dijelovi sustava povezani, kako pokrenuti projekt i kako provjeriti njegovo ponašanje.',
         'cv.cta.projects': 'Pogledaj projekte',
         'cv.cta.contact': 'Kontaktiraj me →',
 
         // Kontakt
         'contact.title': 'Kontakt',
         'contact.subtitle': 'Otvoren sam za suradnju, projekte i prilike za posao.',
-        'contact.prompt': 'Pošaljite mi poruku:',
+        'contact.prompt': 'Za upite o projektima, suradnji ili zaposlenju možete mi se javiti putem obrasca ili izravno e-poštom.',
         'contact.name': 'Vaše ime',
         'contact.email': 'Vaš email',
         'contact.message': 'Vaša poruka',
-        'contact.send': 'Pošalji',
-        'contact.direct': 'Ili direktno:'
+        'contact.send': 'Pošalji poruku',
+        'contact.direct': 'E-pošta:'
     },
     en: {
         'nav.projects': 'Projects',
@@ -91,70 +90,69 @@ const translations = {
 
         // Home
         'hero.title': 'Software Developer',
-        'hero.lead': 'I build applications and data processing systems. My work covers architecture design, API development, and business rule implementation.',
+        'hero.lead': 'I build business applications, APIs, and data processing systems. My projects include a service workshop management app, a business search system, and an interactive math learning tool.',
         'hero.cta': 'View projects',
         'featured.label': 'Featured project',
         'featured.title': 'Local business search & recommendations',
-        'featured.desc': 'Microservices system for searching and recommending local businesses across 10M+ records. API Gateway, Redis cache-aside strategy, gRPC inter-service communication, PostgreSQL, and Docker infrastructure.',
-        'featured.link': 'View project ↗',
+        'featured.desc': 'The system lets users search local businesses and get recommendations by distance, category, and rating. The database holds around 10.2 million records — businesses, users, and reviews.',
+        'featured.link': 'Source code on GitHub ↗',
         'projects.title': 'Selected Projects',
-        'projects.mathengine.desc': 'Interactive mathematics learning tool that shows step-by-step solutions and graphical results. The math core is written in C++ and runs directly in the browser via WebAssembly.',
+        'projects.mathengine.desc': 'An interactive mathematics learning tool that shows the steps of solving a problem and displays the result graphically. The math core is written in C++ and runs directly in the browser via WebAssembly.',
         'projects.mathengine.demo': 'Try it live ↗',
         'projects.mathengine.alt': 'MathEngine: linear equation 3(x - 1) = x + 5 solved step by step, solution x = 4',
-        'projects.servicetrack.desc': 'Native Windows desktop application for service workshops — work orders, clients, devices, labor and parts tracking, and invoice export.',
-        'projects.onlineShop.desc': 'REST API for e-commerce with JWT authentication, admin panel, transactional order processing, and layered architecture.',
-        'projects.smartshop.desc': 'Desktop system for inventory and order management with a three-layer architecture, data validation, and atomic transactions.',
+        'projects.servicetrack.desc': 'A Windows application that lets a service workshop track repairs from device intake to invoice export. Each work order keeps a record of the client, work performed, and parts used.',
+        'projects.onlineShop.desc': 'An API for an online store with user authentication and an admin interface. Orders are processed transactionally to keep related database changes consistent.',
+        'projects.smartshop.desc': 'An inventory and order management application. It validates input data and saves related changes in a single transaction.',
         'ml.title': 'Machine Learning',
-        'ml.classifier.desc': 'Image classification of electronic components using convolutional networks and transfer learning (ResNet18, EfficientNet-B0), with a Streamlit interface for interactive prediction.',
-        'ml.carPrice.desc': 'End-to-end regression ML workflow for predicting used car prices — from data cleaning and feature engineering to model comparison and a final Random Forest model.',
+        'ml.classifier.desc': 'An application that recognizes the type of electronic component in an uploaded photo. Image classification uses the ResNet18 and EfficientNet-B0 convolutional neural networks.',
+        'ml.carPrice.desc': 'A model that estimates the price of a used car based on its attributes. The project covers data preparation, comparison of regression models, and selection of a Random Forest model.',
         'about.title': 'About Me',
-        'about.p1': 'Software developer focused on backend development, application architecture, and building scalable systems. Through projects, I work with REST APIs, microservice architecture, caching mechanisms, relational databases, containerization, and system design principles.',
+        'about.p1': 'I am studying software engineering in Mostar, and previously trained as an electromechanical and electrical engineering technician. That experience shows in my choice of projects, from a service workshop application to recognizing electronic components in photos.',
         'about.more': 'More about me →',
 
         // About (CV)
         'cv.title': 'About Me',
-        'cv.role': 'Software developer — backend development and distributed systems',
+        'cv.role': 'Software developer and software engineering student in Mostar',
         'cv.profile.title': 'Profile',
-        'cv.profile.text': 'Self-motivated backend developer focused on Python, FastAPI, and distributed systems. I work on production-style backend projects involving microservices architecture, caching strategies, event-driven invalidation, observability, large-scale data processing, and scalable backend systems. I focus on performance, reliability, system diagnostics, and clean service architecture.',
-        'cv.now.title': 'What I am currently doing',
-        'cv.now.badge': 'In progress',
-        'cv.now.badge2': 'In progress',
-        'cv.now.fit.title': 'Faculty of Information Technologies – FIT UNMO, Mostar',
-        'cv.now.fit.desc': 'Software Engineering — first year of studies',
-        'cv.now.itba.title': 'IT Business Academy',
-        'cv.now.itba.desc': 'IT Management program, class of 2026.',
-        'cv.edu.title': 'Education',
+        'cv.profile.p1': 'I build applications for working with data, from Windows business tools to distributed services. I design data models and APIs and implement the rules an application follows.',
+        'cv.profile.p2': 'In the <a href="https://github.com/StjepanVelc/yelp-system" target="_blank" rel="noopener noreferrer">local business search system</a> I connected services that handle queries over data from several related tables. In <a href="https://github.com/StjepanVelc/MathEngine" target="_blank" rel="noopener noreferrer">MathEngine</a> I built a math core in C++ that runs in the browser and shows the steps of solving a problem. Both projects have publicly available source code.',
+        'cv.badge.current': 'In progress',
+        'cv.edu.title': 'Education and Training',
         'cv.edu.fit.title': 'Faculty of Information Technologies – FIT UNMO, Mostar',
-        'cv.edu.fit.degree': 'Software Engineering',
+        'cv.edu.fit.degree': 'Software Engineering — first year of studies',
         'cv.edu.fit.period': '2026 – 2030 (expected graduation)',
-        'cv.edu.fit.period2': '2026 – 2030 (expected graduation)',
+        'cv.edu.itba.title': 'IT Business Academy',
+        'cv.edu.itba.degree': 'IT Management program, class of 2026.',
+        'cv.edu.ita.title': 'ITAcademy – School of Programming, Sarajevo',
+        'cv.edu.ita.degree': 'One-year AI & Python Development program. Qualification obtained: Certified Python Data Analyst.',
+        'cv.edu.ita.period': '2025 – 2026',
         'cv.edu.libar.title': 'LIBAR Adult Education Institution',
         'cv.edu.libar.degree': 'Electrical Engineering Technician — supplementary secondary education; completed the fourth year and final examination',
         'cv.edu.libar.period': '2024 – 2026',
         'cv.edu.horvat.title': 'Antun Horvat Vocational School, Đakovo',
         'cv.edu.horvat.degree': 'Electromechanical Technician',
         'cv.edu.horvat.period': '2006 – 2009',
-        'cv.cert.title': 'Certifications and Courses',
-        'cv.cert.ita.title': 'ITAcademy – School of Programming, Sarajevo',
-        'cv.cert.ita.period': '2025 – 2026',
-        'cv.cert.ita.desc': 'One-year AI & Python Development program. Qualification obtained: Certified Python Data Analyst.',
         'cv.skills.title': 'Skills',
+        'cv.skills.lang': 'Languages',
+        'cv.skills.dev': 'Application Development & Communication',
+        'cv.skills.data': 'Databases & Data Processing',
+        'cv.skills.infra': 'Infrastructure & Observability',
         'cv.skills.micro': 'Microservices Architecture',
         'cv.skills.algo': 'Algorithms and Data Structures',
-        'cv.comm.title': 'Communication',
-        'cv.comm.text': 'I clearly communicate technical ideas and solutions through structured problem explanations. I focus on simplifying complex concepts into understandable forms and actively participate in collaborative problem-solving and knowledge sharing.',
+        'cv.work.title': 'How I Work',
+        'cv.work.text': 'I explain technical decisions through the problem they solve. In documentation I describe how the parts of a system connect, how to run the project, and how to verify its behavior.',
         'cv.cta.projects': 'View projects',
         'cv.cta.contact': 'Contact me →',
 
         // Contact
         'contact.title': 'Contact',
         'contact.subtitle': 'Open to collaboration, projects, and job opportunities.',
-        'contact.prompt': 'Send me a message:',
+        'contact.prompt': 'For inquiries about projects, collaboration, or employment, you can reach me via the form or directly by email.',
         'contact.name': 'Your name',
         'contact.email': 'Your email',
         'contact.message': 'Your message',
-        'contact.send': 'Send',
-        'contact.direct': 'Or directly:'
+        'contact.send': 'Send message',
+        'contact.direct': 'Email:'
     }
 };
 
@@ -173,6 +171,14 @@ function setLanguage(lang) {
             } else {
                 el.textContent = i18n[key];
             }
+        }
+    });
+
+    // Prijevodi koji sadrže HTML (npr. poveznice unutar rečenice).
+    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.dataset.i18nHtml;
+        if (i18n[key]) {
+            el.innerHTML = i18n[key];
         }
     });
 
@@ -251,6 +257,6 @@ if (contactForm) {
         }
 
         submitButton.disabled = false;
-        submitButton.textContent = currentLang === 'en' ? 'Send' : 'Pošalji';
+        submitButton.textContent = currentLang === 'en' ? 'Send message' : 'Pošalji poruku';
     });
 }
