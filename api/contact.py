@@ -7,18 +7,19 @@ from pymongo.errors import ConnectionFailure, OperationFailure
 
 
 class handler(BaseHTTPRequestHandler):
-    def do_POST(self):
-        # Omogući CORS
-        self.send_response(200)
+    def _send_json(self, status, payload):
+        self.send_response(status)
         self.send_header("Content-type", "application/json")
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "POST, OPTIONS")
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
         self.end_headers()
+        self.wfile.write(json.dumps(payload).encode("utf-8"))
 
+    def do_POST(self):
         try:
             # Čitaj podatke iz POST requesta
-            content_length = int(self.headers["Content-Length"])
+            content_length = int(self.headers.get("Content-Length", 0))
             post_data = self.rfile.read(content_length)
             data = json.loads(post_data.decode("utf-8"))
 
@@ -54,29 +55,35 @@ class handler(BaseHTTPRequestHandler):
             client.close()
 
             # Odgovori klijentu
-            response = {
-                "success": True,
-                "message": "Poruka uspješno primljena i spremljena!",
-                "id": str(result.inserted_id),
-            }
+            self._send_json(
+                200,
+                {
+                    "success": True,
+                    "message": "Poruka uspješno primljena i spremljena!",
+                    "id": str(result.inserted_id),
+                },
+            )
 
-            self.wfile.write(json.dumps(response).encode("utf-8"))
-
+        except json.JSONDecodeError:
+            self._send_json(
+                400,
+                {"success": False, "message": "Neispravan zahtjev."},
+            )
         except ConnectionFailure:
-            error_response = {
-                "success": False,
-                "message": "Greška pri povezivanju s bazom podataka.",
-            }
-            self.wfile.write(json.dumps(error_response).encode("utf-8"))
-        except ValueError as e:
-            error_response = {
-                "success": False,
-                "message": "Konfiguracija servera nije potpuna.",
-            }
-            self.wfile.write(json.dumps(error_response).encode("utf-8"))
-        except Exception as e:
-            error_response = {"success": False, "message": f"Greška: {str(e)}"}
-            self.wfile.write(json.dumps(error_response).encode("utf-8"))
+            self._send_json(
+                503,
+                {"success": False, "message": "Greška pri povezivanju s bazom podataka."},
+            )
+        except ValueError:
+            self._send_json(
+                500,
+                {"success": False, "message": "Konfiguracija servera nije potpuna."},
+            )
+        except Exception:
+            self._send_json(
+                500,
+                {"success": False, "message": "Greška na serveru."},
+            )
 
     def do_OPTIONS(self):
         # Podržava CORS preflight request

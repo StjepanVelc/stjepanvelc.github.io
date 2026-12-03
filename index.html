@@ -3,147 +3,195 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Stjepan Velc</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stjepan Velc — Softverski developer</title>
+    <meta name="description"
+        content="Portfolio softverskog developera Stjepana Velca. Backend sustavi, API-ji, C++ i strojno učenje.">
+    <meta property="og:title" content="Stjepan Velc — Softverski developer">
+    <meta property="og:description"
+        content="Razvijam aplikacije i sustave za obradu podataka: arhitektura, API-ji i poslovna pravila.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stjepanvelc.github.io/">
+    <meta property="og:image" content="https://github.com/StjepanVelc.png">
+    <link rel="icon" href="https://github.com/StjepanVelc.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header class="site-header">
-        <a href="https://github.com/StjepanVelc" target="_blank" rel="noopener noreferrer">
-            <img src="https://github.com/StjepanVelc.png" alt="Stjepan Velc" class="profile-image">
-        </a>
-        <h1 class="name-shadow">Stjepan Velc</h1>
-        <p data-i18n="header.subtitle">Software Developer • Backend Engineering • System Design</p>
-        <div id="datetime" class="datetime"></div>
-        <button id="langToggle" class="lang-toggle" type="button">ENG</button>
+        <a href="#top" class="brand">Stjepan Velc</a>
+        <nav class="site-nav">
+            <a href="#projects" data-i18n="nav.projects">Projekti</a>
+            <a href="#about" data-i18n="nav.about">O meni</a>
+            <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+            <button id="langToggle" class="lang-toggle" type="button" aria-label="Promijeni jezik">
+                <span id="langHr">HR</span> / <span id="langEn">EN</span>
+            </button>
+        </nav>
     </header>
 
-    <main class="content">
+    <main id="top">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-intro">
+                <h1 data-i18n="hero.title">Softverski developer</h1>
+                <p data-i18n="hero.lead">
+                    Razvijam aplikacije i sustave za obradu podataka. Moj rad obuhvaća projektiranje
+                    arhitekture, razvoj API-ja i implementaciju poslovnih pravila.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary" data-i18n="hero.cta">Pogledaj projekte</a>
+                    <a href="https://github.com/StjepanVelc" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-link">GitHub ↗</a>
+                </div>
+            </div>
+
+            <aside class="featured-card">
+                <p class="featured-label" data-i18n="featured.label">Izdvojeni projekt</p>
+                <h2 data-i18n="featured.title">Pretraga i preporuka lokalnih tvrtki</h2>
+                <p data-i18n="featured.desc">
+                    Mikroservisni sustav za pretragu i preporuke lokalnih tvrtki nad više od 10 milijuna
+                    zapisa. API Gateway, Redis cache-aside strategija, gRPC komunikacija između servisa,
+                    PostgreSQL i Docker infrastruktura.
+                </p>
+                <div class="featured-footer">
+                    <span class="tech">FastAPI · PostgreSQL · Redis · gRPC · Docker</span>
+                    <a href="https://github.com/StjepanVelc/yelp-system" target="_blank" rel="noopener noreferrer"
+                        data-i18n="featured.link">Pogledaj projekt ↗</a>
+                </div>
+            </aside>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <h2 data-i18n="projects.title">Odabrani projekti</h2>
+
+            <article class="project-card project-card-wide">
+                <div class="project-body">
+                    <h3>MathEngine</h3>
+                    <span class="tech">C++20 · WebAssembly · JavaScript</span>
+                    <p data-i18n="projects.mathengine.desc">
+                        Interaktivni alat za učenje matematike koji prikazuje postupak rješavanja korak
+                        po korak i grafički prikaz rezultata. Matematička jezgra napisana je u C++-u i
+                        izvodi se izravno u pregledniku putem WebAssemblyja.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://stjepanvelc.github.io/MathEngine/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-primary" data-i18n="projects.mathengine.demo">Isprobaj uživo ↗</a>
+                        <a href="https://github.com/StjepanVelc/MathEngine" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-link">GitHub ↗</a>
+                    </div>
+                </div>
+                <a href="https://stjepanvelc.github.io/MathEngine/" target="_blank" rel="noopener noreferrer"
+                    class="project-shot">
+                    <img src="assets/mathengine-solver.png" loading="lazy"
+                        alt="MathEngine: linearna jednadžba 3(x - 1) = x + 5 riješena korak po korak, rješenje x = 4"
+                        data-i18n-alt="projects.mathengine.alt">
+                </a>
+            </article>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3><a href="https://github.com/StjepanVelc/ServiceTrack" target="_blank"
+                            rel="noopener noreferrer">ServiceTrack</a></h3>
+                    <span class="tech">C++20 · Win32 API</span>
+                    <p data-i18n="projects.servicetrack.desc">
+                        Nativna Windows desktop aplikacija za servisne radionice — radni nalozi, klijenti,
+                        uređaji, evidencija rada i dijelova te izvoz računa.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3><a href="https://github.com/StjepanVelc/online-shop-api" target="_blank"
+                            rel="noopener noreferrer">Online Shop API</a></h3>
+                    <span class="tech">Python · FastAPI · React · SQLite · JWT</span>
+                    <p data-i18n="projects.onlineShop.desc">
+                        REST API za e-commerce s JWT autentifikacijom, administratorskim panelom,
+                        transakcijskom obradom narudžbi i slojevitom arhitekturom.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3><a href="https://github.com/StjepanVelc/smartshop" target="_blank"
+                            rel="noopener noreferrer">SmartShop</a></h3>
+                    <span class="tech">Python · Tkinter · SQLite</span>
+                    <p data-i18n="projects.smartshop.desc">
+                        Desktop sustav za upravljanje zalihama i narudžbama s tro-slojnom arhitekturom,
+                        validacijom podataka i atomskim transakcijama.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- MACHINE LEARNING -->
+        <section id="ml" class="section">
+            <h2 data-i18n="ml.title">Strojno učenje</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3><a href="https://github.com/StjepanVelc/NeuralNet-Electronic-Parts-Classifier" target="_blank"
+                            rel="noopener noreferrer">Electronic Parts Classifier</a></h3>
+                    <span class="tech">Python · PyTorch · Streamlit</span>
+                    <p data-i18n="ml.classifier.desc">
+                        Klasifikacija slika elektroničkih komponenti konvolucijskim mrežama i transfer
+                        learningom (ResNet18, EfficientNet-B0), sa Streamlit sučeljem za interaktivnu
+                        predikciju.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3><a href="https://github.com/StjepanVelc/Used-Car-Price-Prediction" target="_blank"
+                            rel="noopener noreferrer">Used Car Price Prediction</a></h3>
+                    <span class="tech">Python · scikit-learn · Pandas</span>
+                    <p data-i18n="ml.carPrice.desc">
+                        Cjelovit regresijski ML proces za predviđanje cijena rabljenih automobila — od
+                        čišćenja podataka i inženjeringa značajki do usporedbe modela i finalnog Random
+                        Forest modela.
+                    </p>
+                </article>
+            </div>
+        </section>
 
         <!-- ABOUT -->
-        <section id="about">
+        <section id="about" class="section">
             <h2 data-i18n="about.title">O meni</h2>
             <p data-i18n="about.p1">
-                Software developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju
+                Softverski developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju
                 skalabilnih sustava. Kroz projekte radim s REST API-jima, mikroservisnom arhitekturom,
                 cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima
                 sistemskog dizajna.
             </p>
             <p data-i18n="about.p2">
                 Posebno me zanimaju stabilnost sustava, obrada podataka, jasna arhitektura aplikacija
-                i rješavanje stvarnih problema kroz pouzdana backend rješenja.
+                i rješavanje stvarnih problema kroz pouzdana rješenja — od web API-ja do nativnih
+                C++ aplikacija.
             </p>
         </section>
 
-        <!-- PROJECTS -->
-        <section id="projects">
-            <h2 data-i18n="projects.title">Projekti</h2>
-            <div class="projects-grid">
-
-                <div class="project-card">
-                    <h3>
-                        <a href="https://github.com/StjepanVelc/yelp-system" target="_blank"
-                            rel="noopener noreferrer">Yelp System</a>
-                    </h3>
-                    <p>
-                        Mikroservisni backend sustav za pretragu i preporuke nad ~10M+ zapisa.
-                        Implementira API Gateway, Redis cache-aside strategiju, gRPC komunikaciju,
-                        PostgreSQL i Docker infrastrukturu.
-                    </p>
-                    <span class="project-highlight" data-i18n="projects.featured">Featured</span>
-                    <span class="project-lang">Python • FastAPI • PostgreSQL • Redis • gRPC • Docker • Nginx</span>
-                </div>
-
-                <div class="project-card">
-                    <h3><a href="https://github.com/StjepanVelc/Decision-Engine-API" target="_blank"
-                            rel="noopener noreferrer">Decision
-                            Engine API</a></h3>
-                    <p data-i18n="projects.decisionEngine.desc">Rule-based decision engine API s audit trail sustavom,
-                        dizajniran za evaluaciju poslovnih pravila
-                        i donošenje odluka
-                        uz potpunu sljedivost i skalabilnu arhitekturu.</p>
-                    <span class="project-lang">Python • FastAPI • PostgreSQL • SQLAlchemy • Docker</span>
-                </div>
-
-                <div class="project-card">
-                    <h3><a href="https://github.com/StjepanVelc/smartshop" target="_blank"
-                            rel="noopener noreferrer">SmartShop</a></h3>
-                    <p data-i18n="projects.smartshop.desc">Desktop sustav za upravljanje zalihama i narudžbama s
-                        tro-slojnom arhitekturom, validacijom
-                        podataka i atomskim transakcijama.</p>
-                    <span class="project-lang">Python • Tkinter • SQLite • Docker</span>
-                </div>
-
-                <div class="project-card">
-                    <h3><a href="https://github.com/StjepanVelc/onlline_shoping" target="_blank"
-                            rel="noopener noreferrer">Online Shopping API</a>
-                    </h3>
-                    <p data-i18n="projects.onlineShopping.desc">REST API za e-commerce s JWT autentifikacijom,
-                        upravljanjem korisnicima i serverskom obradom
-                        narudžbi.</p>
-                    <span class="project-lang">Python • FastAPI • SQLite • JWT</span>
-                </div>
-
-                <div class="project-card">
-                    <h3><a href="https://github.com/StjepanVelc/VisualQuantumSuite" target="_blank"
-                            rel="noopener noreferrer">VisualQuantumSuite</a></h3>
-                    <p data-i18n="projects.vqs.desc">Modularna desktop aplikacija koja povezuje C# frontend i Python
-                        simulacije kroz multi-process
-                        arhitekturu.</p>
-                    <span class="project-lang">C# • .NET • Python</span>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- EXPERIMENTS -->
-        <section id="experiments">
-            <h2 data-i18n="experiments.title">Eksperimentalni projekti</h2>
-            <div class="projects-grid">
-
-                <div class="project-card">
-                    <h3><a href="https://github.com/StjepanVelc/quantum_sync_simulator" target="_blank"
-                            rel="noopener noreferrer">Quantum Sync
-                            Simulator</a></h3>
-                    <p data-i18n="experiments.quantum.desc">Eksperimentalna simulacija kvantnih sustava i vizualizacija
-                        dinamike.</p>
-                    <span class="project-lang">Python</span>
-                </div>
-
-                <div class="project-card">
-                    <h3><a href="https://github.com/StjepanVelc/stipe_matrix" target="_blank"
-                            rel="noopener noreferrer">Stipe Matrix</a></h3>
-                    <p data-i18n="experiments.matrix.desc">Edukativna implementacija matričnih operacija od nule.</p>
-                    <span class="project-lang">Python</span>
-                </div>
-
-            </div>
-        </section>
-
         <!-- CONTACT -->
-        <section id="contact">
+        <section id="contact" class="section">
             <h2 data-i18n="contact.title">Kontakt</h2>
             <p data-i18n="contact.prompt">Pošaljite mi poruku:</p>
 
             <form id="contactForm" class="contact-form">
                 <input type="text" name="name" placeholder="Vaše ime" data-i18n-placeholder="contact.name" required>
-                <input type="email" name="email" placeholder="Vaš email" data-i18n-placeholder="contact.email" required>
+                <input type="email" name="email" placeholder="Vaš email" data-i18n-placeholder="contact.email"
+                    required>
                 <textarea name="message" placeholder="Vaša poruka" data-i18n-placeholder="contact.message" rows="5"
                     required></textarea>
-                <button type="submit" data-i18n="contact.send">Pošalji</button>
+                <button type="submit" class="btn btn-primary" data-i18n="contact.send">Pošalji</button>
             </form>
 
             <div id="formMessage" class="form-message"></div>
 
-            <p class="email-link">
-                <span data-i18n="contact.direct">Ili direktno:</span> <a
-                    href="mailto:stjepan.velc@gmail.com">stjepan.velc@gmail.com</a>
+            <p class="contact-line">
+                <span data-i18n="contact.direct">Ili direktno:</span>
+                <a href="mailto:stjepan.velc@gmail.com">stjepan.velc@gmail.com</a>
             </p>
-
-            <p>
-                <span data-i18n="contact.github">GitHub:</span> <a href="https://github.com/StjepanVelc" target="_blank"
+            <p class="contact-line">
+                GitHub:
+                <a href="https://github.com/StjepanVelc" target="_blank"
                     rel="noopener noreferrer">github.com/StjepanVelc</a>
             </p>
         </section>
@@ -160,7 +208,6 @@
             if (saved) {
                 return saved;
             }
-
             const browserLang = (navigator.language || '').toLowerCase();
             return browserLang.startsWith('en') ? 'en' : 'hr';
         }
@@ -168,51 +215,69 @@
         let currentLang = detectInitialLanguage();
 
         const translations = {
-            en: {
-                'header.subtitle': 'Software Developer • Backend Engineering • System Design',
-                'about.title': 'About Me',
-                'about.p1': 'Software developer focused on backend development, application architecture, and building scalable systems. Through projects, I work with REST APIs, microservice architecture, caching mechanisms, relational databases, containerization, and system design principles.',
-                'about.p2': 'I am especially interested in system stability, data processing, clear application architecture, and solving real-world problems through reliable backend solutions.',
-                'projects.title': 'Projects',
-                'projects.featured': 'Featured',
-                'projects.decisionEngine.desc': 'Rule-based decision engine API with an audit trail system, designed for business rule evaluation and decision making with full traceability and scalable architecture.',
-                'projects.smartshop.desc': 'Desktop system for inventory and order management with a three-layer architecture, data validation, and atomic transactions.',
-                'projects.onlineShopping.desc': 'REST API for e-commerce with JWT authentication, user management, and server-side order processing.',
-                'projects.vqs.desc': 'Modular desktop application that connects a C# frontend and Python simulations through a multi-process architecture.',
-                'experiments.title': 'Experimental Projects',
-                'experiments.quantum.desc': 'Experimental simulation of quantum systems and dynamics visualization.',
-                'experiments.matrix.desc': 'Educational implementation of matrix operations from scratch.',
-                'contact.title': 'Contact',
-                'contact.prompt': 'Send me a message:',
-                'contact.name': 'Your name',
-                'contact.email': 'Your email',
-                'contact.message': 'Your message',
-                'contact.send': 'Send',
-                'contact.direct': 'Or directly:',
-                'contact.github': 'GitHub:'
-            },
             hr: {
-                'header.subtitle': 'Software Developer • Backend Engineering • System Design',
-                'about.title': 'O meni',
-                'about.p1': 'Software developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju skalabilnih sustava. Kroz projekte radim s REST API-jima, mikroservisnom arhitekturom, cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima sistemskog dizajna.',
-                'about.p2': 'Posebno me zanimaju stabilnost sustava, obrada podataka, jasna arhitektura aplikacija i rješavanje stvarnih problema kroz pouzdana backend rješenja.',
-                'projects.title': 'Projekti',
-                'projects.featured': 'Featured',
-                'projects.decisionEngine.desc': 'Rule-based decision engine API s audit trail sustavom, dizajniran za evaluaciju poslovnih pravila i donošenje odluka uz potpunu sljedivost i skalabilnu arhitekturu.',
+                'nav.projects': 'Projekti',
+                'nav.about': 'O meni',
+                'nav.contact': 'Kontakt',
+                'hero.title': 'Softverski developer',
+                'hero.lead': 'Razvijam aplikacije i sustave za obradu podataka. Moj rad obuhvaća projektiranje arhitekture, razvoj API-ja i implementaciju poslovnih pravila.',
+                'hero.cta': 'Pogledaj projekte',
+                'featured.label': 'Izdvojeni projekt',
+                'featured.title': 'Pretraga i preporuka lokalnih tvrtki',
+                'featured.desc': 'Mikroservisni sustav za pretragu i preporuke lokalnih tvrtki nad više od 10 milijuna zapisa. API Gateway, Redis cache-aside strategija, gRPC komunikacija između servisa, PostgreSQL i Docker infrastruktura.',
+                'featured.link': 'Pogledaj projekt ↗',
+                'projects.title': 'Odabrani projekti',
+                'projects.mathengine.desc': 'Interaktivni alat za učenje matematike koji prikazuje postupak rješavanja korak po korak i grafički prikaz rezultata. Matematička jezgra napisana je u C++-u i izvodi se izravno u pregledniku putem WebAssemblyja.',
+                'projects.mathengine.demo': 'Isprobaj uživo ↗',
+                'projects.mathengine.alt': 'MathEngine: linearna jednadžba 3(x - 1) = x + 5 riješena korak po korak, rješenje x = 4',
+                'projects.servicetrack.desc': 'Nativna Windows desktop aplikacija za servisne radionice — radni nalozi, klijenti, uređaji, evidencija rada i dijelova te izvoz računa.',
+                'projects.onlineShop.desc': 'REST API za e-commerce s JWT autentifikacijom, administratorskim panelom, transakcijskom obradom narudžbi i slojevitom arhitekturom.',
                 'projects.smartshop.desc': 'Desktop sustav za upravljanje zalihama i narudžbama s tro-slojnom arhitekturom, validacijom podataka i atomskim transakcijama.',
-                'projects.onlineShopping.desc': 'REST API za e-commerce s JWT autentifikacijom, upravljanjem korisnicima i serverskom obradom narudžbi.',
-                'projects.vqs.desc': 'Modularna desktop aplikacija koja povezuje C# frontend i Python simulacije kroz multi-process arhitekturu.',
-                'experiments.title': 'Eksperimentalni projekti',
-                'experiments.quantum.desc': 'Eksperimentalna simulacija kvantnih sustava i vizualizacija dinamike.',
-                'experiments.matrix.desc': 'Edukativna implementacija matričnih operacija od nule.',
+                'ml.title': 'Strojno učenje',
+                'ml.classifier.desc': 'Klasifikacija slika elektroničkih komponenti konvolucijskim mrežama i transfer learningom (ResNet18, EfficientNet-B0), sa Streamlit sučeljem za interaktivnu predikciju.',
+                'ml.carPrice.desc': 'Cjelovit regresijski ML proces za predviđanje cijena rabljenih automobila — od čišćenja podataka i inženjeringa značajki do usporedbe modela i finalnog Random Forest modela.',
+                'about.title': 'O meni',
+                'about.p1': 'Softverski developer s fokusom na backend razvoj, arhitekturu aplikacija i izgradnju skalabilnih sustava. Kroz projekte radim s REST API-jima, mikroservisnom arhitekturom, cache mehanizmima, relacijskim bazama podataka, kontejnerizacijom i principima sistemskog dizajna.',
+                'about.p2': 'Posebno me zanimaju stabilnost sustava, obrada podataka, jasna arhitektura aplikacija i rješavanje stvarnih problema kroz pouzdana rješenja — od web API-ja do nativnih C++ aplikacija.',
                 'contact.title': 'Kontakt',
                 'contact.prompt': 'Pošaljite mi poruku:',
                 'contact.name': 'Vaše ime',
                 'contact.email': 'Vaš email',
                 'contact.message': 'Vaša poruka',
                 'contact.send': 'Pošalji',
-                'contact.direct': 'Ili direktno:',
-                'contact.github': 'GitHub:'
+                'contact.direct': 'Ili direktno:'
+            },
+            en: {
+                'nav.projects': 'Projects',
+                'nav.about': 'About',
+                'nav.contact': 'Contact',
+                'hero.title': 'Software Developer',
+                'hero.lead': 'I build applications and data processing systems. My work covers architecture design, API development, and business rule implementation.',
+                'hero.cta': 'View projects',
+                'featured.label': 'Featured project',
+                'featured.title': 'Local business search & recommendations',
+                'featured.desc': 'Microservices system for searching and recommending local businesses across 10M+ records. API Gateway, Redis cache-aside strategy, gRPC inter-service communication, PostgreSQL, and Docker infrastructure.',
+                'featured.link': 'View project ↗',
+                'projects.title': 'Selected Projects',
+                'projects.mathengine.desc': 'Interactive mathematics learning tool that shows step-by-step solutions and graphical results. The math core is written in C++ and runs directly in the browser via WebAssembly.',
+                'projects.mathengine.demo': 'Try it live ↗',
+                'projects.mathengine.alt': 'MathEngine: linear equation 3(x - 1) = x + 5 solved step by step, solution x = 4',
+                'projects.servicetrack.desc': 'Native Windows desktop application for service workshops — work orders, clients, devices, labor and parts tracking, and invoice export.',
+                'projects.onlineShop.desc': 'REST API for e-commerce with JWT authentication, admin panel, transactional order processing, and layered architecture.',
+                'projects.smartshop.desc': 'Desktop system for inventory and order management with a three-layer architecture, data validation, and atomic transactions.',
+                'ml.title': 'Machine Learning',
+                'ml.classifier.desc': 'Image classification of electronic components using convolutional networks and transfer learning (ResNet18, EfficientNet-B0), with a Streamlit interface for interactive prediction.',
+                'ml.carPrice.desc': 'End-to-end regression ML workflow for predicting used car prices — from data cleaning and feature engineering to model comparison and a final Random Forest model.',
+                'about.title': 'About Me',
+                'about.p1': 'Software developer focused on backend development, application architecture, and building scalable systems. Through projects, I work with REST APIs, microservice architecture, caching mechanisms, relational databases, containerization, and system design principles.',
+                'about.p2': 'I am especially interested in system stability, data processing, clear application architecture, and solving real-world problems through reliable solutions — from web APIs to native C++ applications.',
+                'contact.title': 'Contact',
+                'contact.prompt': 'Send me a message:',
+                'contact.name': 'Your name',
+                'contact.email': 'Your email',
+                'contact.message': 'Your message',
+                'contact.send': 'Send',
+                'contact.direct': 'Or directly:'
             }
         };
 
@@ -236,26 +301,21 @@
                 }
             });
 
-            document.getElementById('langToggle').textContent = selected === 'hr' ? 'ENG' : 'HR';
+            document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+                const key = el.dataset.i18nAlt;
+                if (i18n[key]) {
+                    el.alt = i18n[key];
+                }
+            });
+
+            document.getElementById('langHr').classList.toggle('active', selected === 'hr');
+            document.getElementById('langEn').classList.toggle('active', selected === 'en');
+
             currentLang = selected;
             localStorage.setItem('siteLang', selected);
-            updateDateTime();
-        }
-
-        function updateDateTime() {
-            const now = new Date();
-            const options = {
-                weekday: 'long',
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric'
-            };
-            document.getElementById('datetime').textContent =
-                now.toLocaleDateString(currentLang === 'en' ? 'en-US' : 'hr-HR', options);
         }
 
         setLanguage(currentLang);
-        setInterval(updateDateTime, 1000);
 
         document.getElementById('langToggle').addEventListener('click', function () {
             setLanguage(currentLang === 'hr' ? 'en' : 'hr');
@@ -285,7 +345,7 @@
 
                 const result = await response.json();
 
-                if (result.success) {
+                if (response.ok && result.success) {
                     messageDiv.textContent = currentLang === 'en' ? '✓ Message sent' : '✓ Poruka poslana';
                     messageDiv.className = 'form-message success';
                     this.reset();
